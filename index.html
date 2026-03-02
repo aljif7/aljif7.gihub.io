@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alfredo Jiménez Fernández - Sitio Personal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">AJF</div>
+                <nav>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#origen">Origen</a></li>
+                        <li><a href="#residencia-ocupacion">Residencia y Ocupación</a></li>
+                        <li><a href="#estudios">Estudios</a></li>
+                        <li><a href="#experiencia">Experiencia</a></li>
+                        <li><a href="#redes-sociales">Redes</a></li>
+                        <li><a href="#intereses">Intereses</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="container">
+            <h1>Bienvenido a mi sitio</h1>
+            <p>Alfredo Jiménez Fernández</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <section id="origen" class="section">
+            <h2>Mi Origen</h2>
+            <div class="card">
+                <p>Mi lugar de nacimiento es <strong>La Guadalupe, Veracruz, México</strong>. Nací el <strong>5 de marzo de 1967</strong>.</p>
+                <p>La Guadalupe es un hermoso pueblo costero en el estado de Veracruz, conocido por sus tradiciones, su gente cálida y su rica cultura veracruzana.</p>
+            </div>
+        </section>
+
+        <section id="residencia-ocupacion" class="section">
+            <h2>Residencia y Ocupación Actual</h2>
+            <div class="card">
+                <p>Actualmente, vivo en <strong>Hong Kong</strong> desde el año <strong>2015</strong>.</p>
+                <p>Mi ocupación actual es <strong>Asistente de español en KGV</strong>.</p>
+            </div>
+        </section>
+
+        <section id="estudios" class="section">
+            <h2>Estudios</h2>
+            <div class="card">
+                <h3>Educación Básica</h3>
+                <p><strong>Escuela primaria:</strong> Escuela "Constitución 1917" en mi pueblo natal.</p>
+                <p><strong>Secundaria y preparatoria:</strong> Gutiérrez Zamora, Veracruz.</p>
+            </div>
+            <div class="card">
+                <h3>Educación Superior</h3>
+                <p><strong>Universidad:</strong> Benemérita Universidad Autónoma de Puebla (BUAP), en la ciudad de Puebla, Puebla.</p>
+                <p><strong>Posgrado:</strong> Un año de estudios en la Université Lumière Lyon II, Francia.</p>
+            </div>
+        </section>
+
+        <section id="experiencia" class="section">
+            <h2>Experiencia Profesional</h2>
+            <div class="card">
+                <h3>Desde 1995</h3>
+                <p><strong>Enseñanza de Lenguas Extranjeras</strong> en diversas instituciones educativas.</p>
+                <p>Con más de 25 años de experiencia en el campo de la educación, me he especializado en la enseñanza de idiomas, contribuyendo a la formación de estudiantes en diferentes niveles académicos.</p>
+            </div>
+        </section>
+
+        <section id="redes-sociales" class="section">
+            <h2>Redes Sociales</h2>
+            <div class="card">
+                <p>Activo en plataformas de <strong>WEB3</strong> y <strong>WEB2</strong>, explorando las nuevas tecnologías y manteniendo conexiones en el mundo digital.</p>
+                <div class="social-links">
+                    <a href="https://hive.blog/@aljif7" class="social-link" target="_blank">Hive.io: @aljif7</a>
+                    <a href="https://inleo.io/signup?referral=aljif7" class="social-link" target="_blank">Inleo: aljif7</a>
+                    <a href="https://twitter.com/aljif7" class="social-link" target="_blank">Twitter: @aljif7</a>
+                    <a href="https://www.facebook.com/profile.php?id=718459769" class="social-link" target="_blank">Facebook</a>
+                    <a href="https://www.instagram.com/aljif7/?hl=en" class="social-link" target="_blank">Instagram</a>
+                    <a href="https://www.linkedin.com/in/jimenez-fernandez-599aa822/" class="social-link" target="_blank">LinkedIn</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="intereses" class="section">
+            <h2>Intereses</h2>
+            <div class="card">
+                <p>Mis principales intereses incluyen:</p>
+                <ul style="margin-left: 2rem; margin-top: 1rem;">
+                    <li>Educación y pedagogía de lenguas extranjeras</li>
+                    <li>Tecnologías emergentes (WEB3, blockchain)</li>
+                    <li>Cultura veracruzana y tradiciones mexicanas</li>
+                    <li>Intercambio cultural internacional</li>
+                    <li>Innovación educativa y metodologías de enseñanza</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Alfredo Jiménez Fernández. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling para la navegación
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Efecto de aparición al hacer scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.section').forEach(section => {
+            section.style.opacity = '0';
+            section.style.transform = 'translateY(20px)';
+            section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
+
